@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Northbyte Studio</title>
+<title>Frostbyte Studio</title>
 <meta name="claude:search" content="Home page for a small web design studio that builds websites, booking and client portals for local businesses. Visitors switch between three site levels in a live preview, read pricing and the monthly care plan on separate tabs, ask the assistant, and book a call. Navy, cobalt and amber with wide display type.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
@@ -87,7 +87,7 @@ section h2{font-size:clamp(26px,4vw,40px);margin:12px 0 14px}
 <div class="top">
   <div class="wrap" style="padding:0">
     <nav class="nav" aria-label="Main">
-      <a class="logo" href="#"><i></i>Northbyte Studio</a>
+      <a class="logo" href="#"><i></i>Frostbyte Studio</a>
       <div class="tabs" role="tablist" aria-label="Pages"><a class="l" data-t="" href="#">Home</a><a class="l" data-t="services" href="#services">Services</a><a class="l" data-t="pricing" href="#pricing">Pricing</a><a class="l" data-t="work" href="#work">Work</a><a class="l" data-t="contact" href="#contact">Contact</a></div>
       <a class="btn" href="https://calendly.com/asimibrahim1999/website-consultation" style="padding:9px 18px;font-size:15px">Book a call</a>
     </nav>
@@ -272,7 +272,7 @@ footer{background:#0a1220;color:#8794b0;font-size:14px;padding:22px 0}
   <div class="chips" id="chips"></div>
   <form id="cf"><label for="ci" style="position:absolute;left:-9999px">Your question</label><input id="ci" type="text" placeholder="Ask about services or pricing" autocomplete="off"><button class="btn blue" type="submit" style="padding:9px 16px">Send</button></form>
 </div>
-<footer><div class="wrap" style="display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between"><span>Northbyte Studio · Winnipeg, Manitoba</span><span><a href="#services" style="color:#c5cfe6">Services</a> · <a href="#pricing" style="color:#c5cfe6">Pricing</a> · <a href="#contact" style="color:#c5cfe6">Contact</a></span></div></footer>
+<footer><div class="wrap" style="display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between"><span>Frostbyte Studio · Winnipeg, Manitoba</span><span><a href="#services" style="color:#c5cfe6">Services</a> · <a href="#pricing" style="color:#c5cfe6">Pricing</a> · <a href="#contact" style="color:#c5cfe6">Contact</a></span></div></footer>
 
 <script>
 const L={
@@ -300,7 +300,7 @@ const KB=[
  [/domain|address|url/i,'The full custom site runs on your own domain, like yourbusiness.ca. The starter and booking sites run on a free web address.'],
  [/portal|dashboard|client|login|account/i,'The full custom site includes a private portal where your clients see updates and send documents, and an owner dashboard that shows bookings and sign-ups and sends alerts to your phone.'],
  [/ai|assistant|chat|bot/i,'The full custom site includes an assistant like this one. Visitors ask questions and get answers right away, with no account needed, and it can pass a conversation on to you.'],
- [/who|where|about|located|winnipeg/i,'Northbyte Studio is based in Winnipeg, Manitoba and works with local businesses.']];
+ [/who|where|about|located|winnipeg/i,'Frostbyte Studio is based in Winnipeg, Manitoba and works with local businesses.']];
 const $=s=>document.querySelector(s);
 function say(c,x){const p=document.createElement('p');p.className=c;p.textContent=x;$('#msgs').append(p);$('#msgs').scrollTop=1e6;}
 function ask(q){say('u',q);const h=KB.find(k=>k[0].test(q));setTimeout(()=>say('a',h?h[1]:'I don’t have an answer for that one. The quickest way to get it is a free 20 minute call, or email asimibrahim1999@gmail.com.'),300);}
