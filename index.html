@@ -125,13 +125,15 @@ section h2{font-size:clamp(26px,4vw,40px);margin:12px 0 14px}
 .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
 .box h3{font-size:19px;margin-bottom:10px}
 .box p{color:var(--muted)}
+.four{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}
+@media (max-width:700px){.four{grid-template-columns:1fr}}
 .num{font:700 15px var(--display);color:var(--cobalt);margin-bottom:14px;display:block}
 </style>
 <section data-v="services"><div class="wrap">
   <span class="kicker">What we build</span>
   <h2>Everything a small business site needs, and nothing it doesn’t</h2>
   <p class="lede">Each piece plugs into the next, so you can start small and add more when the business is ready.</p>
-  <div class="three">
+  <div class="four">
     <div class="box"><h3>Websites</h3><p>Clear pages for your services, story, hours and contact details. Fast on phones, easy to read and written in plain language.</p></div>
     <div class="box"><h3>Online booking</h3><p>Clients pick a day and time themselves. They get a confirmation email, and the appointment lands on your calendar.</p></div>
     <div class="box"><h3>AI assistant</h3><p>Answers visitors’ questions about your services, hours and prices right away, with no account needed. Try the one on this site.</p></div>
@@ -165,16 +167,38 @@ section h2{font-size:clamp(26px,4vw,40px);margin:12px 0 14px}
 </div></section>
 
 <style>
-.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:34px;align-items:start}
-.plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
-.plan.top3{background:var(--ink);color:#fff;border-color:var(--ink)}
-.plan h3{font-size:18px}
-.amt{font:700 30px var(--display);margin:14px 0 4px}
-.per{color:var(--muted);font-size:15px}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;align-items:stretch}
+@media (max-width:860px){.price{grid-template-columns:1fr}}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;position:relative}
+.plan.top3{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:0 20px 44px rgba(15,26,46,.22)}
+.ptag{position:absolute;top:-13px;left:28px;background:var(--amber);color:#1b1300;font:700 12px var(--body);padding:4px 12px;border-radius:999px}
+.plan h3{font-size:19px}
+.pk{color:var(--muted);font-size:15px;margin-top:4px}
+.top3 .pk{color:var(--soft)}
+.amt{font:800 34px var(--display);margin:18px 0 2px;letter-spacing:-.02em}
+.per{color:var(--muted);font-size:14px}
 .top3 .per{color:var(--soft)}
-.plan ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
-.plan li{padding-left:22px;position:relative;font-size:16px}
-.plan li::before{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:2px;background:var(--amber);transform:rotate(45deg)}
+.plan ul{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:11px;flex:1;align-content:start}
+.plan li{display:flex;gap:10px;font-size:15.5px;line-height:1.45}
+.plan li svg{flex:none;width:20px;height:20px;padding:3px;border-radius:50%;background:var(--cobalt);color:#fff;margin-top:1px}
+.top3 li svg{background:var(--amber);color:#1b1300}
+.btn.solid{background:var(--amber);border-color:var(--amber);color:#1b1300}
+.btn.wide{justify-content:center;width:100%}
+.btn.ghost{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff;filter:none}
+.cmph{font-size:20px;margin-top:64px}
+.tblw{overflow-x:auto;margin-top:16px}
+.cmpt{width:100%;border-collapse:collapse;font-size:15.5px;min-width:520px}
+.cmpt th,.cmpt td{padding:13px 12px;border-bottom:1px solid var(--line);text-align:center}
+.cmpt th:first-child,.cmpt td:first-child{text-align:left}
+.cmpt thead th{font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.cmpt thead th:last-child,.cmpt td:last-child{background:#eef2fd}
+.cmpt td.y::before,.cmpt td.n::before{content:"";display:inline-block;vertical-align:middle}
+.cmpt td.y::before{width:22px;height:22px;border-radius:50%;background:var(--cobalt) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center/13px no-repeat}
+.cmpt td.n::before{width:12px;height:2px;border-radius:2px;background:#c3cbdd}
+.cmpt td.pv{font-weight:700;white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:600px){.cmpt{min-width:0;font-size:13.5px;table-layout:fixed}.cmpt th,.cmpt td{padding:10px 4px}.cmpt th:first-child,.cmpt td:first-child{width:40%}.cmpt td.pv{white-space:normal}}
 .care{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:22px}
 .care div{border-top:3px solid var(--cobalt);padding-top:12px}
 .care b{display:block}
@@ -185,10 +209,12 @@ section h2{font-size:clamp(26px,4vw,40px);margin:12px 0 14px}
   <h2>Three levels, prices on the page</h2>
   <p class="lede">Start with what you need now. Moving up later keeps everything you already have. Prices in Canadian dollars.</p>
   <div class="price">
-    <div class="plan" style="background:var(--paper)"><h3>Starter site</h3><div class="amt">$300</div><div class="per">One time</div><ul><li>One page with services, about, hours and contact</li><li>Works on phones and computers</li><li>Hosted on a free web address</li><li>Handed over when it’s done</li></ul></div>
-    <div class="plan" style="background:var(--paper)"><h3>Booking site</h3><div class="amt">$600</div><div class="per">One time</div><ul><li>Everything in the starter site</li><li>Online booking calendar</li><li>Automatic confirmation emails</li><li>Appointments land on your calendar</li></ul></div>
-    <div class="plan top3"><h3>Full custom site</h3><div class="amt">$1,200</div><div class="per">Setup, plus $75 a month</div><ul><li>Everything in the booking site</li><li>Your own custom domain</li><li>Booking and welcome emails from your address</li><li>Client portal for updates, documents and messages</li><li>Owner dashboard with phone alerts</li><li>AI assistant that answers common questions</li><li>Updates and fixes included every month</li></ul></div>
+<div class="plan"><h3>Starter site</h3><p class="pk">A clean page that gets you found</p><div class="amt">$300</div><p class="per">One time</p><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>One page with services, about, hours and contact</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Works on phones and computers</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Hosted on a free web address</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Handed over when it’s done</span></li></ul><a class="btn ghost wide" href="https://calendly.com/asimibrahim1999/website-consultation">Get started</a></div>
+<div class="plan"><h3>Booking site</h3><p class="pk">Clients book themselves</p><div class="amt">$600</div><p class="per">One time</p><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Everything in the starter site</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Online booking calendar</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Automatic confirmation emails</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Appointments land on your calendar</span></li></ul><a class="btn ghost wide" href="https://calendly.com/asimibrahim1999/website-consultation">Get started</a></div>
+<div class="plan top3"><span class="ptag">Everything included</span><h3>Full custom site</h3><p class="pk">Built around how you work</p><div class="amt">$1,200</div><p class="per">Setup, plus $75 a month</p><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Everything in the booking site</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Your own custom domain</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Emails from your own address</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Client portal and owner dashboard</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>AI assistant for common questions</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4L18 8"/></svg><span>Updates and fixes every month</span></li></ul><a class="btn solid wide" href="https://calendly.com/asimibrahim1999/website-consultation">Book a call</a></div>
   </div>
+  <h3 class="cmph">Compare plans</h3>
+  <div class="tblw"><table class="cmpt"><thead><tr><th><span class="sr">Feature</span></th><th>Starter</th><th>Booking</th><th>Full custom</th></tr></thead><tbody><tr><td>Pages for services, about and contact</td><td class="y"><span class="sr">Included</span></td><td class="y"><span class="sr">Included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>Works on phones and computers</td><td class="y"><span class="sr">Included</span></td><td class="y"><span class="sr">Included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>Online booking calendar</td><td class="n"><span class="sr">Not included</span></td><td class="y"><span class="sr">Included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>Confirmation emails</td><td class="n"><span class="sr">Not included</span></td><td class="y"><span class="sr">Included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>Your own custom domain</td><td class="n"><span class="sr">Not included</span></td><td class="n"><span class="sr">Not included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>Emails from your own address</td><td class="n"><span class="sr">Not included</span></td><td class="n"><span class="sr">Not included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>Client portal</td><td class="n"><span class="sr">Not included</span></td><td class="n"><span class="sr">Not included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>Owner dashboard and phone alerts</td><td class="n"><span class="sr">Not included</span></td><td class="n"><span class="sr">Not included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>AI assistant</td><td class="n"><span class="sr">Not included</span></td><td class="n"><span class="sr">Not included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>Monthly updates and fixes</td><td class="n"><span class="sr">Not included</span></td><td class="n"><span class="sr">Not included</span></td><td class="y"><span class="sr">Included</span></td></tr><tr><td>Price</td><td class="pv">$300</td><td class="pv">$600</td><td class="pv">$1,200 + $75/mo</td></tr></tbody></table></div>
   <h3 style="font-size:20px;margin-top:56px">Where the monthly fee goes</h3>
   <div class="care">
     <div><b>Domain</b><span>Your web address, renewed every year.</span></div>
